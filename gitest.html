@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ejercicio Git - Chaira Zapa</title>
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --card: #ffffff;
+      --accent: #4f46e5;
+      --text: #0f172a;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, var(--bg), #e9eef8);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+    }
+
+    .window {
+      width: min(420px, 90%);
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+      padding: 22px;
+      text-align: center;
+      border: 1px solid rgba(15,23,42,0.04);
+    }
+
+    .title-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #ef4444;
+      box-shadow: inset 0 -1px 0 rgba(0,0,0,0.08);
+    }
+    .dot:nth-child(2) { background: #f59e0b; }
+    .dot:nth-child(3) { background: #10b981; }
+
+    h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .content {
+      margin-top: 8px;
+      font-size: 15px;
+      color: #334155;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .ok-btn {
+      margin-top: 18px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      background: linear-gradient(180deg, var(--accent), #3730a3);
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      box-shadow: 0 6px 14px rgba(79,70,229,0.18);
+    }
+
+    .ok-btn:active { transform: translateY(1px); }
+  </style>
+</head>
+<body>
+  <div class="window" role="dialog" aria-labelledby="win-title" aria-describedby="win-desc">
+    <div class="title-bar" aria-hidden="true">
+      <div class="dots" title="Ventana">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+      <h1 id="win-title">Ejercicio Git</h1>
+    </div>
+
+    <div class="content" id="win-desc">
+      <strong>ejercicio git - chaira zapa</strong>
+      <span>|</span>
+      <strong>estoy usando git</strong>
+    </div>
+
+    <button class="ok-btn" onclick="alert('¡Listo!')">OK</button>
+  </div>
+</body>
+</html>
